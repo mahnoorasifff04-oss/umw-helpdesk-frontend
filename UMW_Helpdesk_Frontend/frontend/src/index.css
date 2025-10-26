@@ -1,0 +1,30 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ✅ Apply a clean base font and background */
+body {
+  @apply bg-gradient-to-r from-blue-100 via-blue-200 to-blue-300 text-gray-800;
+  font-family: "Poppins", sans-serif;
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+}
+
+/* ✅ Ensure all inputs, buttons, and forms look smooth */
+input, select, button {
+  font-family: inherit;
+  outline: none;
+}
+
+/* ✅ Center React root element */
+#root {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Optional: Smooth transitions */
+* {
+  transition: all 0.2s ease-in-out;
+}

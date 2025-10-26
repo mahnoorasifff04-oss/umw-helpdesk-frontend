@@ -1,0 +1,139 @@
+/* 🌐 Full page setup */
+.landing-page {
+  position: relative;
+  height: 100vh;
+  width: 100%;
+  background: url("C:\Users\Lenovo PC\Desktop\UMW_Helpdesk_Frontend\frontend\public\images\uni-bg.jpg.jpg") no-repeat center center/cover;
+  overflow: hidden;
+  color: white;
+  font-family: "Poppins", sans-serif;
+}
+
+/* 🔷 Dark blue transparent overlay for readability */
+.landing-page::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 20, 60, 0.6); /* dark blue overlay */
+  z-index: 0;
+}
+
+/* 🌟 Subtle background animation */
+.overlay::before {
+  content: "";
+  position: absolute;
+  width: 200%;
+  height: 200%;
+  top: -50%;
+  left: -50%;
+  background: radial-gradient(circle, rgba(255, 255, 255, 0.05) 10%, transparent 10%);
+  background-size: 100px 100px;
+  animation: moveBackground 20s linear infinite;
+  z-index: 1;
+}
+
+@keyframes moveBackground {
+  from {
+    transform: translate(0, 0);
+  }
+  to {
+    transform: translate(100px, 100px);
+  }
+}
+
+/* 🏛️ Header (Logo + Uni name) */
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding-top: 40px;
+  gap: 15px;
+  position: relative;
+  z-index: 2;
+}
+
+.logo {
+  width: 90px;
+  height: 90px;
+  object-fit: contain;
+  filter: drop-shadow(0 0 10px #ffffffaa);
+}
+
+.uni-name {
+  font-size: 2.2rem;
+  font-weight: 700;
+  color: #ffffff;
+  text-shadow: 0 0 20px #007bff, 0 0 10px #007bff;
+}
+
+/* 🧭 Main content */
+.content {
+  text-align: center;
+  margin-top: 8%;
+  max-width: 650px;
+  margin-left: auto;
+  margin-right: auto;
+  position: relative;
+  z-index: 2;
+}
+
+.content h2 {
+  font-size: 2.4rem;
+  margin-bottom: 15px;
+  text-shadow: 0 0 15px #00aaff;
+}
+
+.content p {
+  font-size: 1.15rem;
+  color: #e0e9ff;
+  line-height: 1.7;
+  margin-top: 10px;
+}
+
+/* 💠 Get Started Button */
+.get-started-btn {
+  background: linear-gradient(90deg, #007bff, #00aaff);
+  color: white;
+  border: none;
+  margin-top: 35px;
+  padding: 14px 45px;
+  font-size: 1.1rem;
+  border-radius: 35px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 0 15px rgba(0, 123, 255, 0.7);
+}
+
+.get-started-btn:hover {
+  background: linear-gradient(90deg, #0056cc, #0088ff);
+  box-shadow: 0 0 25px rgba(0, 123, 255, 1);
+  transform: translateY(-2px);
+}
+
+/* 🧾 Footer */
+.footer {
+  position: absolute;
+  bottom: 20px;
+  width: 100%;
+  text-align: center;
+  color: #bcd4ff;
+  font-size: 0.95rem;
+  letter-spacing: 0.3px;
+  z-index: 2;
+}
+
+/* ✨ Responsive */
+@media (max-width: 768px) {
+  .uni-name {
+    font-size: 1.8rem;
+  }
+  .content h2 {
+    font-size: 1.8rem;
+  }
+  .content p {
+    font-size: 1rem;
+  }
+}

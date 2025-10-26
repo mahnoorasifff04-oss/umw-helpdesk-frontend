@@ -1,0 +1,125 @@
+/* Full screen container */
+.dashboard-fullscreen {
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background-color: #f1f5f9; /* Light gray page background */
+  color: #1e3a8a; /* Default text color */
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  overflow-y: auto;
+  padding-bottom: 30px;
+}
+
+/* Header */
+.dashboard-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 50px;
+  background-color: white;
+  border-bottom: 3px solid #1e3a8a; /* Blue underline */
+  border-radius: 8px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+  flex-shrink: 0;
+}
+
+.dashboard-header h1 {
+  font-size: 26px;
+  font-weight: bold;
+  color: #1e3a8a; /* Blue text */
+}
+
+/* Header buttons */
+.header-buttons {
+  display: flex;
+  gap: 15px;
+}
+
+.header-buttons button {
+  background-color: #1e3a8a; /* Blue button */
+  color: white;
+  padding: 10px 25px;
+  border-radius: 8px;
+  font-weight: bold;
+  border: none;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.header-buttons button:hover {
+  background-color: #2563eb; /* Lighter blue hover */
+  transform: scale(1.05);
+}
+
+/* Main content */
+.dashboard-main {
+  flex: 1;
+  padding: 30px 50px;
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
+
+/* Features Grid */
+.features-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 25px;
+}
+
+/* Feature Card */
+.feature-card {
+  background-color: white;
+  color: #1e3a8a; /* Blue text */
+  padding: 25px 20px;
+  border-radius: 12px;
+  text-align: center;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.1);
+}
+
+.feature-card:hover {
+  background-color: #1e3a8a; /* Blue hover */
+  color: white;
+  transform: translateY(-8px) scale(1.05);
+  box-shadow: 0 12px 25px rgba(0,0,0,0.2);
+}
+
+.feature-icon {
+  font-size: 36px;
+  margin-bottom: 12px;
+  color: #2563eb; /* Blue icon */
+  transition: color 0.3s ease;
+}
+
+.feature-card:hover .feature-icon {
+  color: #facc15; /* Icon turns yellow on hover */
+}
+
+/* Recent Activities */
+.recent-activities {
+  background-color: white;
+  color: #1e3a8a;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.1);
+}
+
+.recent-activities h2 {
+  font-size: 22px;
+  margin-bottom: 15px;
+  font-weight: bold;
+}
+
+.recent-activities ul {
+  list-style-type: disc;
+  padding-left: 25px;
+  color: #1e3a8a;
+}
+
+.recent-activities p {
+  color: #6b7280; /* Gray text for "No activities" */
+}
